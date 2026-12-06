@@ -2,9 +2,10 @@
 
 App de ligação 1:1 com compartilhamento de tela.
 
-**Versão 1.1.0** — supressão de ruído com IA, volume e sensibilidade do microfone,
-correção do eco/voz robótica no Android, visual novo e atualização dentro do app.
-A partir desta versão, o próprio Ponte avisa quando sair uma versão nova.
+**Versão 1.1.1** — corrige a tela preta ao compartilhar a tela do PC para o celular e
+traz um supressor de eco extra no celular. Inclui tudo da 1.1.0: supressão de ruído com IA,
+volume e sensibilidade do microfone, visual novo e atualização dentro do app
+(quem já tem a 1.1.0 recebe o aviso no próprio Ponte).
 
 ## Android
 **[Baixar Ponte-Android.apk](https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk)** (31 MB, celulares atuais)
