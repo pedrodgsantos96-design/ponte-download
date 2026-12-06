@@ -1,15 +1,15 @@
 {
-  "version": "1.1.1",
-  "build": 3,
+  "version": "1.1.2",
+  "build": 4,
   "notes": [
-    "Correção da tela preta ao compartilhar a tela do PC para o celular",
-    "Supressor de eco extra no celular: menos eco da sua voz voltando",
-    "Supressão de ruído com IA, sensibilidade do microfone e atualização dentro do app"
+    "A tela compartilhada recomeça sozinha se travar (jogo abrindo, tela cheia, troca de resolução)",
+    "Volume da voz e do som da tela da outra pessoa (botão Áudio)",
+    "Modo Fluidez (mantém o FPS em jogos) ou Nitidez (texto) e mais prioridade para o Ponte no Windows"
   ],
   "android": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk",
-  "androidSize": 32358541,
+  "androidSize": 32358737,
   "androidUniversal": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-universal.apk",
-  "androidUniversalSize": 92305785,
+  "androidUniversalSize": 92338753,
   "windows": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Windows.zip",
-  "windowsSize": 22156492
+  "windowsSize": 22184266
 }

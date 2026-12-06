@@ -2,10 +2,11 @@
 
 App de ligação 1:1 com compartilhamento de tela.
 
-**Versão 1.1.1** — corrige a tela preta ao compartilhar a tela do PC para o celular e
-traz um supressor de eco extra no celular. Inclui tudo da 1.1.0: supressão de ruído com IA,
-volume e sensibilidade do microfone, visual novo e atualização dentro do app
-(quem já tem a 1.1.0 recebe o aviso no próprio Ponte).
+**Versão 1.1.2** — a tela compartilhada não trava mais à toa: se a captura parar (jogo abrindo,
+mudando de resolução, entrando em tela cheia), ela recomeça sozinha. Também traz controle de
+volume da voz e do som da tela da outra pessoa, modo **Fluidez** (mantém o FPS em jogos) ou
+**Nitidez** (texto) e mais prioridade para o Ponte no Windows quando um jogo pesado está aberto.
+Quem já tem a 1.1.0 ou 1.1.1 recebe o aviso no próprio Ponte.
 
 ## Android
 **[Baixar Ponte-Android.apk](https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk)** (31 MB, celulares atuais)
