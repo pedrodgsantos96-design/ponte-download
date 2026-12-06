@@ -1,15 +1,15 @@
 {
-  "version": "1.1.2",
-  "build": 4,
+  "version": "1.1.3",
+  "build": 5,
   "notes": [
-    "A tela compartilhada recomeça sozinha se travar (jogo abrindo, tela cheia, troca de resolução)",
-    "Volume da voz e do som da tela da outra pessoa (botão Áudio)",
-    "Modo Fluidez (mantém o FPS em jogos) ou Nitidez (texto) e mais prioridade para o Ponte no Windows"
+    "O áudio não vai mais atrasando durante a chamada (voz e som da tela não esperam mais o vídeo)",
+    "Som da tela do PC com bem menos atraso",
+    "Tela do PC no celular: resolução fixa e recuperação automática se a imagem congelar"
   ],
   "android": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk",
-  "androidSize": 32358737,
+  "androidSize": 32424273,
   "androidUniversal": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-universal.apk",
-  "androidUniversalSize": 92338753,
+  "androidUniversalSize": 92486209,
   "windows": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Windows.zip",
-  "windowsSize": 22184266
+  "windowsSize": 22196970
 }

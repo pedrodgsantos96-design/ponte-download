@@ -2,11 +2,11 @@
 
 App de ligação 1:1 com compartilhamento de tela.
 
-**Versão 1.1.2** — a tela compartilhada não trava mais à toa: se a captura parar (jogo abrindo,
-mudando de resolução, entrando em tela cheia), ela recomeça sozinha. Também traz controle de
-volume da voz e do som da tela da outra pessoa, modo **Fluidez** (mantém o FPS em jogos) ou
-**Nitidez** (texto) e mais prioridade para o Ponte no Windows quando um jogo pesado está aberto.
-Quem já tem a 1.1.0 ou 1.1.1 recebe o aviso no próprio Ponte.
+**Versão 1.1.3** — o áudio não vai mais atrasando durante a chamada: a voz e o som da tela
+deixaram de esperar pelo vídeo, e o som da tela do PC sai com bem menos atraso. Quando a tela do
+PC vai para o celular, a resolução fica fixa (o celular travava a imagem nas trocas) e, se a
+imagem parar mesmo assim, o Ponte refaz a recepção sozinho. O vídeo também se adapta melhor
+quando a internet do celular aperta. Quem já tem a 1.1.x recebe o aviso no próprio Ponte.
 
 ## Android
 **[Baixar Ponte-Android.apk](https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk)** (31 MB, celulares atuais)
