@@ -1,0 +1,16 @@
+{
+  "version": "1.1.0",
+  "build": 2,
+  "notes": [
+    "Supressão de ruído com IA: tira teclado, ventilador e barulho de fundo",
+    "Volume e sensibilidade do microfone, com medidor ao vivo",
+    "Correção do eco e da voz robótica no Android",
+    "Visual novo e atualização dentro do app"
+  ],
+  "android": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk",
+  "androidSize": 32356557,
+  "androidUniversal": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-universal.apk",
+  "androidUniversalSize": 92287517,
+  "windows": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Windows.zip",
+  "windowsSize": 22154380
+}

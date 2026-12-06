@@ -2,10 +2,14 @@
 
 App de ligação 1:1 com compartilhamento de tela.
 
-## Android
-**[Baixar Ponte-Android.apk](https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk)** (29 MB, celulares atuais)
+**Versão 1.1.0** — supressão de ruído com IA, volume e sensibilidade do microfone,
+correção do eco/voz robótica no Android, visual novo e atualização dentro do app.
+A partir desta versão, o próprio Ponte avisa quando sair uma versão nova.
 
-Celular antigo? Use o [Ponte-Android-universal.apk](https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-universal.apk) (83 MB).
+## Android
+**[Baixar Ponte-Android.apk](https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk)** (31 MB, celulares atuais)
+
+Celular antigo? Use o [Ponte-Android-universal.apk](https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-universal.apk) (88 MB).
 
 Como instalar: abra o arquivo baixado. Se o Android avisar sobre "fontes desconhecidas",
 toque em **Configurações** e permita instalar apps desse navegador/gerenciador de arquivos.
