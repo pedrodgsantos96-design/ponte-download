@@ -1,22 +1,21 @@
 {
-  "version": "1.1.4",
-  "build": 6,
+  "version": "1.1.5",
+  "build": 7,
   "notes": [
-    "Visual novo: botões, chaves, diálogos e avisos redesenhados, com fonte e ícones próprios",
-    "Celular envia a tela em H264 pelo hardware (mais leve e frio) e recebe o PC em VP8",
-    "Chamadas mais estáveis: reconexão melhor, saída limpa e várias falhas corrigidas",
-    "Atualização do celular baixa pela metade do tamanho"
+    "Tela compartilhada mais lisa com jogos pesados abertos (de ~30 para ~48 fps estáveis)",
+    "Imagem chega com bem menos atraso (espera máxima de 40 ms, antes até 125 ms)",
+    "Fim do travamento de voz quando a resolução da tela mudava"
   ],
   "android": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk",
   "androidSize": 31193824,
   "androidGz": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk.gz",
-  "androidGzSize": 14916112,
+  "androidGzSize": 14921192,
   "androidV7": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-v7.apk",
   "androidV7Size": 23158388,
   "androidV7Gz": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-v7.apk.gz",
-  "androidV7GzSize": 12871278,
+  "androidV7GzSize": 12873990,
   "androidUniversal": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-universal.apk",
   "androidUniversalSize": 88306636,
   "windows": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Windows.zip",
-  "windowsSize": 21073437
+  "windowsSize": 21078530
 }

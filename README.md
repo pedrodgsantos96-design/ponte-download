@@ -2,11 +2,11 @@
 
 App de ligação 1:1 com compartilhamento de tela.
 
-**Versão 1.1.4** — visual totalmente novo (botões, chaves, diálogos e avisos redesenhados, fonte
-Inter e ícones próprios). O celular agora envia a tela em H264 pelo hardware, mais leve e sem
-esquentar, e recebe a tela do PC em VP8; se algum aparelho não aceitar o H264, o Ponte troca
-sozinho. Chamadas mais estáveis, várias falhas de transmissão corrigidas e a atualização pelo
-celular baixa pela metade do tamanho. Quem já tem a 1.1.x recebe o aviso no próprio Ponte.
+**Versão 1.1.5** — a tela compartilhada fica lisa mesmo com jogos pesados abertos (de ~30 para
+~48 fps estáveis, sem cair com o tempo), a imagem chega com bem menos atraso e acabou o
+travamento de voz que acontecia quando a resolução da tela mudava. Inclui tudo da 1.1.4: visual
+novo, H264 por hardware no celular e atualização pela metade do tamanho. Quem já tem a 1.1.x
+recebe o aviso no próprio Ponte.
 
 ## Android
 **[Baixar Ponte-Android.apk](https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk)** (30 MB, celulares atuais)
