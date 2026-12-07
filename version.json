@@ -1,21 +1,21 @@
 {
-  "version": "1.1.5",
-  "build": 7,
+  "version": "1.1.6",
+  "build": 8,
   "notes": [
-    "Tela compartilhada mais lisa com jogos pesados abertos (de ~30 para ~48 fps estáveis)",
-    "Imagem chega com bem menos atraso (espera máxima de 40 ms, antes até 125 ms)",
-    "Fim do travamento de voz quando a resolução da tela mudava"
+    "Visual novo nos botões: brilho, resposta ao passar o mouse e ao tocar",
+    "Barra da chamada mais clara: o que está ligado acende",
+    "Campo do código mostra onde vai cada número"
   ],
   "android": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk",
   "androidSize": 31193824,
   "androidGz": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk.gz",
-  "androidGzSize": 14921192,
+  "androidGzSize": 14922925,
   "androidV7": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-v7.apk",
-  "androidV7Size": 23158388,
+  "androidV7Size": 23174772,
   "androidV7Gz": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-v7.apk.gz",
-  "androidV7GzSize": 12873990,
+  "androidV7GzSize": 12876618,
   "androidUniversal": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android-universal.apk",
-  "androidUniversalSize": 88306636,
+  "androidUniversalSize": 88323024,
   "windows": "https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Windows.zip",
-  "windowsSize": 21078530
+  "windowsSize": 21076366
 }

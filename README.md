@@ -2,11 +2,10 @@
 
 App de ligação 1:1 com compartilhamento de tela.
 
-**Versão 1.1.5** — a tela compartilhada fica lisa mesmo com jogos pesados abertos (de ~30 para
-~48 fps estáveis, sem cair com o tempo), a imagem chega com bem menos atraso e acabou o
-travamento de voz que acontecia quando a resolução da tela mudava. Inclui tudo da 1.1.4: visual
-novo, H264 por hardware no celular e atualização pela metade do tamanho. Quem já tem a 1.1.x
-recebe o aviso no próprio Ponte.
+**Versão 1.1.6** — botões com acabamento novo (brilho, resposta ao passar o mouse e ao tocar),
+barra da chamada que acende o que está ligado e campo do código mais claro. Inclui tudo da 1.1.5:
+tela lisa (~48 fps) mesmo com jogos pesados abertos e bem menos atraso na imagem e na voz.
+Quem já tem a 1.1.x recebe o aviso no próprio Ponte.
 
 ## Android
 **[Baixar Ponte-Android.apk](https://github.com/pedrodgsantos96-design/ponte-download/raw/main/Ponte-Android.apk)** (30 MB, celulares atuais)
